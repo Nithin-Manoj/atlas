@@ -14,7 +14,7 @@ Here we can compare the general price distributions for Airbnb properties in Bos
 
 ![Graph 1](figures/graph1.png)
 
-As shown, Boston has a greater median price (252.00)thanDenver(160.81); there is also a greater interquartile range in Boston, implying there is more variability in the price of properties. Overall, it is generally easier for travellers to identify more affordable housing in Denver compared to Boston. Examining the distribution provides a far more informative overview of price points than simply analysing the mean.
+As shown, Boston has a greater median price (252.00) than Denver (160.81); there is also a greater interquartile range in Boston, implying there is more variability in the price of properties. Overall, it is generally easier for travellers to identify more affordable housing in Denver compared to Boston. Examining the distribution provides a far more informative overview of price points than simply analysing the mean.
 
 ### Graph 2 – Price by Property Type
 
