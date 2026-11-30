@@ -2,7 +2,7 @@
 
 ## Abstract
 
-This project analyses and predicts Airbnb prices using statistics and machine learning, building on previous work carried out by [David Mulas Zelenskaya](https://github.com/davidmulss/Individual_project) and focusing on Boston. We analyse new Boston Airbnb information alongside Denver, Colorado, through September 2026 Inside Airbnb data cuts. It was assumed that property-related and machine learning analysis would be comparable for both cities. Our analysis highlights that Boston has a greater median price (252.00)thanDenver(160.81). Simple Linear Regression produced a slightly more accurate prediction (lower RMSE) than Random Forest for both of the cities.
+This project analyses and predicts Airbnb prices using statistics and machine learning, building on previous work carried out by [David Mulas Zelenskaya](https://github.com/davidmulss/Individual_project) and focusing on Boston. We analyse new Boston Airbnb information alongside Denver, Colorado, through September 2026 Inside Airbnb data cuts. It was assumed that property-related and machine learning analysis would be comparable for both cities. Our analysis highlights that Boston has a greater median price (252.00) than Denver (160.81). Simple Linear Regression produced a slightly more accurate prediction (lower RMSE) than Random Forest for both of the cities.
 
 ---
 
